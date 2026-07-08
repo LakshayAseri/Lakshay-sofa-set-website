@@ -393,6 +393,104 @@ html{
 }
 
 @media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 14px 20px;
+    }
+
+    .shopName {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .navbarContent {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .navbarContent a {
+        font-size: 14px;
+    }
+
+    .whatsappButton {
+        padding: 7px 12px;
+    }
+
+    .heroSection {
+        height: auto;
+        padding: 24px 20px 30px;
+    }
+
+    .tagline1 {
+        font-size: 36px;
+    }
+
+    .tagline p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .buttonGroup {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .design,
+    .location {
+        width: 100%;
+        max-width: 220px;
+        min-height: 48px;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 16px 24px;
+        justify-content: flex-start;
+    }
+
+    .stat {
+        flex: 1 1 calc(50% - 24px);
+        min-width: 140px;
+    }
+
+    .stat h2 {
+        font-size: 32px;
+    }
+
+    .stat p {
+        font-size: 15px;
+    }
+
+    .ourStory,
+    .story-extra {
+        padding: 30px 20px 10px;
+    }
+
+    .headingOfOurStory,
+    .ourStoryDetails,
+    .story-more-text,
+    .readMore {
+        padding-left: 20px;
+        padding-right: 20px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .headingOfOurStory {
+        font-size: 22px;
+    }
+
+    .ourStoryDetails p,
+    .story-more-text p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
     .collection {
         gap: 16px;
         padding: 20px;
@@ -406,12 +504,94 @@ html{
     .SOP {
         padding: 0 20px;
         gap: 16px;
+        justify-content: center;
     }
 
     .main {
         flex: 1 1 100%;
         max-width: 100%;
         margin-left: 0;
+        padding: 20px;
+    }
+
+    .main h4 {
+        font-size: 18px;
+    }
+
+    .heading,
+    .background,
+    .featured,
+    .line,
+    .us {
+        text-align: center;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .featured,
+    .line,
+    .us {
+        font-size: 28px;
+    }
+
+    .card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .middleSection {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .address,
+    .call,
+    .email-box,
+    .instagramBox {
+        grid-column: auto;
+        grid-row: auto;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 0;
+        min-height: auto;
+        padding: 14px;
+        font-size: 18px;
+        border-top-width: 4px;
+        border-bottom-width: 4px;
+    }
+
+    .ourAddress,
+    .email-box .ourEmail,
+    .instagram {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .ourAddress img,
+    .email-box .ourEmail img,
+    .instagram img {
+        width: 44px;
+    }
+
+    .call > .detail,
+    .address > .detail,
+    .email-box > .detail,
+    .instagramBox > .detail {
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+    #gallery {
+        padding: 20px;
+        grid-template-columns: 1fr;
+    }
+
+    #gallery-title {
+        font-size: 32px;
+        padding: 0 20px;
     }
 }
 
