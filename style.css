@@ -1,0 +1,576 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.navbar {
+    background-color: #834237;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.shopName {
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-weight: bold;
+    margin-left: 55px;
+    font-size: 20px;
+}
+
+.subHeading {
+    color: rgb(216, 181, 65);
+    font-size: 13px;
+}
+
+.shopLogo {
+    height: 65px;
+    width: 65px;
+}
+
+.shopLogo img {
+    width: 100%;
+    height: 100%;
+}
+
+.navbarContent{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:25px;
+    color:white;
+    margin-left:auto;
+}
+.navbarContent a {
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;      /* Change if your old text was larger/smaller */
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbarContent a:hover {
+    color: rgb(216, 181, 65);
+}
+.whatsappButton {
+    color: white;
+    background-color: #25D366;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.heroSection {
+    background-color: #4b261f;
+    height: 500px;
+    padding : 40px;
+    
+}
+
+.subHeading2 {
+    color: rgb(216, 181, 65);
+    font-size:12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 0;
+    
+}
+.tagline1{
+    color : white;
+    font-family: "Cormorant Garamond", serif;
+    font-size : 60px;
+    
+}
+.tagline2{
+    color : rgb(216, 181, 65);
+    font-style : italic;
+    
+}
+.tagline{
+    color : #aa8982;
+    font-size : 20px;
+}
+.buttonGroup {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.design, .location {
+    height: 53px;
+    width: 200px;
+    border-style: none;
+    font-size: large;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.design {
+    background-color: rgb(216, 181, 65);
+    color: #4b261f;
+}
+
+.location {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.location img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+.divider{
+    width: 90%;
+    height: 1px;
+    background: rgb(216, 181, 65);
+    margin: 20px 0;
+}
+
+.hero-stats{
+    display: flex;
+    gap: 50px;
+    margin-top: 10px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.stat h2{
+    font-size:52px;
+    color:#d4a62a;
+    font-weight:700;
+    margin-bottom:8px;
+    line-height: 1;
+}
+
+.stat p{
+    font-size:20px;
+    color:#bca291;
+    line-height:1.4;
+    margin: 0;
+}
+.ourStory{
+    width: 100%;
+    background-color: white;
+    padding: 50px 50px 8px;
+}
+
+.subHeading3 {
+    color: rgb(216, 181, 65);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: "Montserrat", sans-serif;
+    margin: 0 0 4px;
+}
+
+.headingOfOurStory{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 0 50px 8px;
+    margin: 0;
+}
+.ourStoryDetails , .story-more-text {
+    font-family: "Montserrat", sans-serif;
+    padding: 0 50px 10px;
+    text-align: left;
+    margin-top: 0;
+}
+
+.ourStoryDetails p {
+    margin: 0;
+    line-height: 1.7;
+    color: #4b261f;
+}
+
+/* Smooth expand/collapse for the extra story text */
+.story-extra {
+    padding: 0 50px 10px;
+    color: #4b261f;
+}
+
+.story-more-text {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.6s ease, opacity 0.4s ease;
+}
+
+.story-more-text.show {
+    max-height: 500px;
+    opacity: 1;
+    margin-top: 12px;
+}
+
+.story-more-text p {
+    margin: 0 0 10px;
+    line-height: 1.7;
+}
+
+.readMore {
+    margin: 0 50px 20px;
+    color: rgb(216, 181, 65);
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: "Montserrat", sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+.gallery{
+    width : 100%;
+    min-height : 800px;
+    background-color: rgba(247, 225, 225, 0.253);
+}
+.heading,.background{
+    font-family: "Montserrat", sans-serif ;
+    color: rgb(216, 181, 65);
+    font-weight : bold;
+    font-size : 13px;
+    letter-spacing: 1px;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    gap: 30px;
+}
+
+.heading::before,
+.heading::after,
+.background::before,
+.background::after {
+    content: '';
+    flex: 0 0 150px;
+    height: 1px;
+    background-color: rgb(216, 181, 65);
+}
+.featured{
+    color : #834237;
+    font-family : "Cormorant Garamond", serif;
+    font-size : 35px;
+    font-weight : 800;
+    display : flex;
+    justify-content : center; 
+    align-items : center;
+    padding-top : 15px;
+
+}
+
+.collection {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px 50px 30px 80px;
+    box-sizing: border-box;
+}
+.card-link{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px;
+    max-width: 300px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgb(216, 181, 65);
+    color: #4b261f;
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #834237;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #999;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+.whyChooseUs{
+    width : 100%;
+    height : auto;
+    min-height: 500px;
+    background-color: #834237;
+    margin-top : 80px;
+    padding: 0 50px 0 80px;
+}
+.line{
+    color : white;
+    font-family: "Cormorant Garamond", serif;
+    font-size : 35px;
+    font-weight : 800;
+    display : flex;
+    justify-content : center; 
+    align-items : center;
+    padding-top : 15px;
+    margin-bottom : 50px;
+}
+.SOP{
+    display : flex;
+    flex-wrap : wrap;
+    gap : 30px;
+    padding: 0 50px 0 80px;
+}
+.main{
+    color : white;
+    font-family: "Cormorant Garamond", serif;
+    font-size : 20px;
+    margin-bottom :20px ;
+    width : 300px;
+    flex: 0 0 300px;
+    border : 2px solid rgb(216, 181, 65);
+    padding : 25px ;
+}
+.main h4{
+    margin-bottom: 10px;
+    font-weight : 700;
+    font-family: "Montserrat", sans-serif;
+}
+
+@media (max-width: 768px) {
+    .collection {
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .SOP {
+        padding: 0 20px;
+        gap: 16px;
+    }
+
+    .main {
+        flex: 1 1 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+}
+
+.upperSection{
+    width : 100%;
+    height : 12000pxpx;
+    background-color : rgba(247, 225, 225, 0.253);
+}
+.upperSection {
+    color : #834237;
+    font-family : "Cormorant Garamond", serif;
+    font-size : 20px;
+    font-weight : 800;
+    padding: 15px;
+}
+.us{
+    font-size: 45px;
+    margin-top : 10px;
+    line-height: 1;
+    font-weight: 700;
+}
+.detail{
+    margin-top : 12px;
+    color : #4b261f;
+}
+.middleSection { 
+    padding : 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(280px, 320px));
+    gap: 24px 80px;
+    justify-content: center;
+    align-items: start;
+}
+.address {
+    grid-column: 2;
+    grid-row: 1;
+}
+.call {
+    grid-column: 1;
+    grid-row: 1;
+}
+.email-box {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 20px;
+}
+.instagramBox {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 20px;
+}
+.call,
+.address,
+.email-box,
+.instagramBox{
+    width: 100%;
+    max-width: 320px;
+    min-height: 220px;
+    border-style: solid;
+    border-left: none;
+    border-right: none;
+    padding: 16px;
+    box-sizing: border-box;
+    font-size: 20px;
+    border-top: 5px solid rgb(216, 181, 65);
+    border-bottom: 5px solid rgb(216, 181, 65);
+}
+.call,
+.address,
+.instagramBox {
+    display: flex;
+    flex-direction: column;
+}
+.call > .detail,
+.address > .detail,
+.email-box > .detail,
+.instagramBox > .detail {
+    margin-top: 12px;
+    color : #4b261f;
+    font-weight: 700;
+}
+.call .phone-list,
+.email-box .ourEmail p,
+.instagram p {
+    margin: 0;
+    line-height: 1.6;
+}
+.ourAddress,
+.email-box .ourEmail,
+.instagram {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+.ourAddress img,
+.email-box .ourEmail img,
+.instagram img {
+    width: 60px;
+    height: auto;
+}
+.ourAddress p,
+.email-box .ourEmail p {
+    margin: 0;
+    color : #4b261f;
+    line-height: 1.5;
+    flex: 1;
+}
+.ourAddress img {
+    width: 60px;
+    height: auto;
+}
+.ourAddress p {
+    margin: 0;
+    color : #4b261f;
+    line-height: 1.5;
+    flex: 1;
+}
+
+#gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+padding:40px;
+
+}
+
+.gallery-image{
+
+width:100%;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.gallery-image:hover{
+
+transform:scale(1.04);
+
+}
+#gallery-title {
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    color: #834237;
+    margin: 40px 0 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
